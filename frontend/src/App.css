@@ -1,0 +1,33 @@
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.users-list {
+  margin-top: 20px;
+  background-color: #3a3f47;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.users-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.users-list li {
+  padding: 10px;
+  margin: 5px 0;
+  background-color: #4a5058;
+  border-radius: 4px;
+}
